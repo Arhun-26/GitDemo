@@ -1,0 +1,94 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "verify-amazon-shopping-page;verify-login-functionalities",
+        "keyword": "Scenario",
+        "line": 5,
+        "name": "verify login functionalities",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "user launches the browser and verify homepage",
+            "match": {
+              "location": "file:\\C:\\Users\\BB877VL\\playwright-demo\\StepDefinitions\\amazonsteps.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5412073000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "user enters in the search filed",
+            "match": {
+              "location": "file:\\C:\\Users\\BB877VL\\playwright-demo\\StepDefinitions\\amazonsteps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1561863099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "user verify the page is redirected to the search page",
+            "match": {
+              "location": "file:\\C:\\Users\\BB877VL\\playwright-demo\\StepDefinitions\\amazonsteps.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 357870800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "user click on the product",
+            "match": {
+              "location": "file:\\C:\\Users\\BB877VL\\playwright-demo\\StepDefinitions\\amazonsteps.ts:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1426054599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "user verify the product is displayed",
+            "match": {
+              "location": "file:\\C:\\Users\\BB877VL\\playwright-demo\\StepDefinitions\\amazonsteps.ts:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2581595799
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@test",
+            "line": 4
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "verify-amazon-shopping-page",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Verify Amazon shopping page",
+    "tags": [],
+    "uri": "Features\\login.feature"
+  }
+]
